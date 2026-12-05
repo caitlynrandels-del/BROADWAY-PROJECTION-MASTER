@@ -57,3 +57,8 @@ window.postMessage({address: '/void/phase', args: [2]})
 window.postMessage({address: '/void/go'})
 window.postMessage({address: '/void/blackout'})
 window.postMessage({address: '/void/spawn'})
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
